@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6f1e3;font-family:"Noto Sans",Arial,sans-serif;color:#0f1922}
+.page{width:1024px;height:1024px;padding:8px 11px 7px;overflow:hidden}
+.topband{display:flex;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:1.5px;border-bottom:2.5px solid #0f1922;padding-bottom:3px}
+.topband .red{color:#a31621}
+h1.title{font-family:"Noto Serif",Georgia,serif;font-size:40px;font-weight:900;text-align:center;line-height:1.02;margin:4px 0 2px;letter-spacing:.2px}
+.deck{text-align:center;color:#a31621;font-family:"Noto Serif",Georgia,serif;font-size:14px;font-weight:700;margin-bottom:4px}
+.regions{display:flex;height:20px;margin-bottom:4px}
+.regions div{color:#fff;font-size:9px;font-weight:700;text-align:center;line-height:20px;overflow:hidden;white-space:nowrap}
+.fields{font-size:9px;text-align:center;line-height:1.4;padding-bottom:3px;border-bottom:1px solid #0f1922;margin-bottom:4px}
+.fields b{color:#a31621}
+.bigstats{display:flex;gap:5px;margin-bottom:5px}
+.bigstats .box{flex:1;border:1.5px solid #0f1922;background:#fff;text-align:center;padding:2px 2px}
+.bigstats .num{font-size:19px;font-weight:900;color:#a31621;line-height:1}
+.bigstats .lbl{font-size:7.5px;font-weight:700;letter-spacing:.4px;line-height:1.3;margin-top:2px}
+.front3{display:flex;gap:6px;margin-bottom:4px}
+.story{flex:1;border:1.5px solid #0f1922;background:#fff}
+.story .art svg{display:block;width:100%;height:auto}
+.story h3{font-size:16px;line-height:1.2;margin:5px 8px 3px}
+.story p{font-size:11px;line-height:1.38;margin:0 8px 4px}
+.story .foot{display:flex;justify-content:space-between;align-items:center;margin:0 8px 5px;font-size:8px}
+.pill{display:inline-block;color:#fff;font-size:7.5px;font-weight:700;padding:1px 5px;letter-spacing:.4px}
+.ver{font-size:8px;font-weight:900;letter-spacing:.6px}
+.ver.o{color:#1e7d46}.ver.r{color:#1d4e89}.ver.c{color:#a31621}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:4px}
+.card{border:1.5px solid #0f1922;background:#fff}
+.card .art svg{display:block;width:100%;height:auto}
+.card h3{font-size:13px;line-height:1.22;margin:4px 6px 2px}
+.card p{font-size:10px;line-height:1.32;margin:0 6px 3px}
+.card .foot{display:flex;justify-content:space-between;align-items:center;margin:0 6px 4px;font-size:7.5px}
+.lower{display:flex;gap:6px;margin-bottom:4px}
+.mapcard{width:300px;flex:none;border:1.5px solid #0f1922;background:#d9e8f2}
+.mapcard h2{font-size:10px;letter-spacing:1.4px;background:#0f1922;color:#f6f1e3;padding:3px 8px}
+.mapcard h2 span{color:#e8b90f;font-weight:400;letter-spacing:.3px}
+.mapcard svg{display:block;width:100%;height:auto}
+.mapcard .keys{font-size:8px;line-height:1.4;color:#22303e;padding:3px 8px 5px}
+.list{flex:1;border:1.5px solid #0f1922;background:#fff}
+.list h2{font-size:10px;letter-spacing:1.4px;background:#a31621;color:#fff;padding:3px 8px}
+.list h2 span{font-weight:400;letter-spacing:.3px}
+.list .cols{display:flex}
+.list ul{list-style:none;width:50%;padding:3px 5px 2px 7px}
+.list li{font-size:11px;line-height:1.28;padding:1.5px 0;border-bottom:1px dotted #ddd5bc;white-space:nowrap}
+.list li b{color:#a31621}
+.list li .t{font-size:7.5px;font-weight:900;color:#1e7d46}
+.list li .t.r{color:#1d4e89}.list li .t.c{color:#a31621}
+.datecheck{font-size:8.5px;line-height:1.35;color:#5a5240}
+.datecheck b{color:#0f1922}
+.sources{font-size:8px;line-height:1.4;color:#5a5240;margin-top:2px}
+</style></head><body><div class="page">
+<div class="topband"><span>THE WORLD IN ONE DAY &middot; ONE PAGE, ONE DAY</span><span class="red">33 STORIES &middot; 11 REGIONS &middot; 16 FIELDS</span></div>
+<h1 class="title">Wednesday 25 November 2026</h1>
+<div class="deck">US proposes tariffs on 14 economies, up to 35% &nbsp;&middot;&nbsp; AI doubts sink Asian chip stocks &nbsp;&middot;&nbsp; Pakistan&rsquo;s first astronaut docks at Tiangong</div>
+<div class="regions">
+<div style="background:#1d4e89;width:15.2%">N. AMERICA 5</div>
+<div style="background:#7a3b8f;width:9.1%">LATIN AM. 3</div>
+<div style="background:#0f5c46;width:24.2%">EUROPE 8</div>
+<div style="background:#8a6d1b;width:15.2%">M. EAST 5</div>
+<div style="background:#a31621;width:6.1%">N. AFRICA 2</div>
+<div style="background:#5b4a8a;width:3%">1</div>
+<div style="background:#b3541e;width:3%">1</div>
+<div style="background:#0f6b7a;width:9.1%">E. ASIA 3</div>
+<div style="background:#4a7a1f;width:6.1%">SE ASIA 2</div>
+<div style="background:#8a2f5c;width:6.1%">OCEANIA 2</div>
+<div style="background:#333;width:2.9%">1</div>
+</div>
+<div class="fields"><b>16 FIELDS</b> &mdash; War 7 &middot; Markets 3 &middot; Economy 3 &middot; Security 3 &middot; Disaster 3 &middot; Space 2 &middot; Transport 2 &middot; Justice 2 &middot; Trade 1 &middot; Labour 1 &middot; Energy 1 &middot; Diplomacy 1 &middot; Politics 1 &middot; Business 1 &middot; Humanitarian 1 &middot; Safety 1</div>
+<div class="bigstats">
+<div class="box"><div class="num">35%</div><div class="lbl">TOP PROPOSED US TARIFF<br>ON VIETNAM</div></div>
+<div class="box"><div class="num">&minus;6.2%</div><div class="lbl">KOSPI CLOSE<br>AT 4,697.51</div></div>
+<div class="box"><div class="num">1st</div><div class="lbl">PAKISTANI ABOARD<br>TIANGONG</div></div>
+<div class="box"><div class="num">31</div><div class="lbl">KILLED IN CAIRO<br>TANKER FIRE</div></div>
+<div class="box"><div class="num">&euro;50bn</div><div class="lbl">EU QUANTUM FUND<br>APPROVED</div></div>
+<div class="box"><div class="num">17,000</div><div class="lbl">TAKA GARMENT WAGE<br>FROM 12,500</div></div>
+</div>
+<div class="front3">
+<div class="story"><div class="art"><svg viewBox="0 0 330 128" xmlns="http://www.w3.org/2000/svg">
+<rect width="330" height="128" fill="#bfe0ee"/><rect y="88" width="330" height="40" fill="#1d4e89"/>
+<path d="M0 88 Q80 82 165 88 T330 88 V128 H0 Z" fill="#2a6db0"/>
+<rect x="60" y="64" width="210" height="24" fill="#0f1922"/>
+<rect x="70" y="40" width="34" height="24" fill="#a31621"/><rect x="108" y="40" width="34" height="24" fill="#e8b90f"/>
+<rect x="146" y="40" width="34" height="24" fill="#1e7d46"/><rect x="184" y="40" width="34" height="24" fill="#1d4e89"/>
+<rect x="222" y="40" width="34" height="24" fill="#b3541e"/>
+<rect x="88" y="20" width="34" height="20" fill="#1e7d46"/><rect x="126" y="20" width="34" height="20" fill="#a31621"/>
+<rect x="164" y="20" width="34" height="20" fill="#e8b90f"/><rect x="202" y="20" width="34" height="20" fill="#1d4e89"/>
+<rect x="106" y="2" width="34" height="18" fill="#a31621"/><rect x="144" y="2" width="34" height="18" fill="#1e7d46"/>
+<rect x="182" y="2" width="34" height="18" fill="#e8b90f"/>
+<circle cx="292" cy="22" r="22" fill="#a31621"/><text x="292" y="28" font-size="15" font-weight="900" fill="#fff" text-anchor="middle">35%</text>
+<text x="12" y="120" font-size="10" font-weight="700" fill="#fff">14 ECONOMIES &middot; SECTION 301</text>
+</svg></div>
+<h3>1 &middot; US proposes tariffs on 14 economies, up to 35%</h3>
+<p>USTR, after an 8-month probe, proposes tariffs: Vietnam 35%, India 25%, China 20%, Singapore 20%; the EU, Japan, Korea, Taiwan and Switzerland capped at 15%.</p>
+<div class="foot"><span class="pill" style="background:#1d4e89">WASHINGTON &middot; TRADE</span><span class="ver o">OFFICIAL</span></div>
+</div>
+<div class="story"><div class="art"><svg viewBox="0 0 330 128" xmlns="http://www.w3.org/2000/svg">
+<rect width="330" height="128" fill="#0f1922"/>
+<g stroke="#3a5068" stroke-width="1"><line x1="0" y1="32" x2="330" y2="32"/><line x1="0" y1="64" x2="330" y2="64"/><line x1="0" y1="96" x2="330" y2="96"/></g>
+<polyline points="15,26 70,36 125,50 180,68 235,86 290,106 318,118" fill="none" stroke="#e03131" stroke-width="4"/>
+<circle cx="15" cy="26" r="4" fill="#e03131"/><circle cx="180" cy="68" r="4" fill="#e03131"/><circle cx="318" cy="118" r="4" fill="#e03131"/>
+<rect x="12" y="6" width="92" height="16" fill="#a31621"/><text x="58" y="18" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">AI SPENDING DOUBTS</text>
+<text x="18" y="112" font-size="11" font-weight="700" fill="#fff">KOSPI &minus;6.2%</text>
+<text x="150" y="52" font-size="11" font-weight="700" fill="#fff">SK HYNIX &minus;11.1%</text>
+<text x="215" y="80" font-size="11" font-weight="700" fill="#fff">SAMSUNG &minus;9.9%</text>
+</svg></div>
+<h3>2 &middot; AI doubts sink Asian chip stocks: Kospi closes &minus;6.2%</h3>
+<p>Kospi ends at 4,697.51; SK Hynix &minus;11.1%, Samsung &minus;9.9%, SoftBank &minus;14.8%. Taiex &minus;4.8% and Nikkei &minus;2.8% as AI doubt hit chip stocks at the open.</p>
+<div class="foot"><span class="pill" style="background:#0f5c46">SEOUL &middot; TOKYO &middot; TAIPEI &middot; MARKETS</span><span class="ver r">REPORTED</span></div>
+</div>
+<div class="story"><div class="art"><svg viewBox="0 0 330 128" xmlns="http://www.w3.org/2000/svg">
+<rect width="330" height="128" fill="#0a1a33"/>
+<g fill="#fff"><circle cx="20" cy="18" r="1.5"/><circle cx="60" cy="30" r="1"/><circle cx="110" cy="12" r="1.5"/><circle cx="160" cy="26" r="1"/><circle cx="210" cy="14" r="1.5"/><circle cx="260" cy="28" r="1"/><circle cx="310" cy="16" r="1.5"/><circle cx="40" cy="55" r="1"/><circle cx="290" cy="50" r="1"/></g>
+<path d="M0 108 Q165 74 330 108 V128 H0 Z" fill="#2a6db0"/>
+<rect x="120" y="44" width="90" height="24" fill="#c8ccd2" stroke="#0f1922" stroke-width="2"/>
+<rect x="30" y="50" width="82" height="13" fill="#2a6db0" stroke="#0f1922" stroke-width="1.5"/>
+<rect x="218" y="50" width="82" height="13" fill="#2a6db0" stroke="#0f1922" stroke-width="1.5"/>
+<circle cx="165" cy="36" r="9" fill="#e8b90f" stroke="#0f1922" stroke-width="1.5"/>
+<rect x="146" y="72" width="14" height="9" fill="#1e7d46"/><rect x="170" y="72" width="14" height="9" fill="#a31621"/>
+<text x="14" y="18" font-size="10" font-weight="900" fill="#fff">FIRST FOREIGNER ON TIANGONG</text>
+<text x="14" y="122" font-size="10" font-weight="700" fill="#fff">SHENZHOU-24 DOCKS 03:56 UTC</text>
+</svg></div>
+<h3>3 &middot; Pakistan&rsquo;s first astronaut docks at China&rsquo;s space station</h3>
+<p>Muhammad Zeeshan Ali, 40, a former Pakistani Air Force pilot, is the first foreigner aboard Tiangong. He stays 5&ndash;10 days; crewmate Zhu Yangzhu stays a year.</p>
+<div class="foot"><span class="pill" style="background:#0f6b7a">JIUQUAN &middot; SPACE</span><span class="ver o">OFFICIAL</span></div>
+</div>
+</div>
+<div class="cards">
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#f2e3c8"/>
+<path d="M100 6 L110 20 L126 22 L114 32 L118 46 L100 38 L82 46 L86 32 L74 22 L90 20 Z" fill="#e07800"/>
+<path d="M100 18 L105 28 L116 30 L108 36 L110 44 L100 40 L90 44 L92 36 L84 30 L95 28 Z" fill="#f5a623"/>
+<rect x="30" y="46" width="140" height="9" rx="3" fill="#3a3a3a"/>
+<circle cx="55" cy="57" r="5" fill="#0f1922"/><circle cx="145" cy="57" r="5" fill="#0f1922"/>
+<rect x="118" y="4" width="64" height="17" fill="#a31621"/><text x="150" y="16" font-size="11" font-weight="900" fill="#fff" text-anchor="middle">31 DEAD</text>
+</svg></div>
+<h3>4 &middot; Fuel tanker fire kills 31 near Cairo</h3>
+<p>Tanker overturns on the Ring Road; 21 hurt, 27 vehicles burn.</p>
+<div class="foot"><span class="pill" style="background:#a31621">GIZA &middot; DISASTER</span><span class="ver o">OFFICIAL</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#dfe8f2"/>
+<rect x="18" y="18" width="52" height="46" fill="#8a94a6"/><rect x="78" y="28" width="44" height="36" fill="#6b7688"/>
+<rect x="130" y="10" width="52" height="54" fill="#8a94a6"/>
+<path d="M150 24 L158 34 L172 36 L160 46 L162 58 L150 50 L138 58 L140 46 L128 36 L142 34 Z" fill="#e07800"/>
+<circle cx="60" cy="10" r="7" fill="#a31621"/>
+</svg></div>
+<h3>5 &middot; Israeli strike kills Hamas security chief, 4 dead</h3>
+<p>Abu al-Awf, his wife and two daughters die in Shati camp.</p>
+<div class="foot"><span class="pill" style="background:#8a6d1b">GAZA CITY &middot; WAR</span><span class="ver r">REPORTED</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#101c2e"/>
+<path d="M60 64 V24 M40 64 V36 M80 64 V36 M50 30 L70 30 M45 42 L75 42" stroke="#8fa3b8" stroke-width="3"/>
+<path d="M130 4 L118 28 L130 24 L122 52 L146 20 L132 24 Z" fill="#e8b90f"/>
+<text x="100" y="58" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">5 REGIONS OUT</text>
+</svg></div>
+<h3>6 &middot; Russian strikes kill 5, cut power in 5 regions</h3>
+<p>Zaporizhzhia plant runs on diesel after its 17th grid loss.</p>
+<div class="foot"><span class="pill" style="background:#0f5c46">UKRAINE &middot; WAR</span><span class="ver r">REPORTED</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#cfe3ef"/><rect y="42" width="200" height="22" fill="#1d4e89"/>
+<rect x="14" y="32" width="10" height="10" fill="#0f1922"/><rect x="34" y="20" width="10" height="10" fill="#0f1922"/>
+<rect x="54" y="26" width="26" height="16" fill="#5b6b7d"/><rect x="92" y="16" width="10" height="10" fill="#0f1922"/>
+<rect x="130" y="24" width="44" height="18" fill="#5b6b7d"/>
+<text x="100" y="12" font-size="10" font-weight="900" fill="#a31621" text-anchor="middle">4 DRONES DOWN</text>
+</svg></div>
+<h3>7 &middot; Saudis down 4 Houthi drones after Hodeidah strike</h3>
+<p>Coalition: 4 drones destroyed over Ras Tanura, no casualties.</p>
+<div class="foot"><span class="pill" style="background:#8a6d1b">RAS TANURA &middot; WAR</span><span class="ver r">REPORTED</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#e8f2e4"/>
+<rect x="16" y="22" width="90" height="42" fill="#7a9cc6"/><rect x="16" y="22" width="90" height="9" fill="#1d4e89"/>
+<rect x="118" y="28" width="66" height="36" fill="#b3541e"/>
+<text x="151" y="50" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">17,000</text>
+<text x="100" y="14" font-size="10" font-weight="900" fill="#1e7d46" text-anchor="middle">WAGE +36%</text>
+</svg></div>
+<h3>8 &middot; Garment minimum wage rises 36% to 17,000 taka</h3>
+<p>Board votes 4&ndash;2; workers had demanded 25,000.</p>
+<div class="foot"><span class="pill" style="background:#b3541e">DHAKA &middot; LABOUR</span><span class="ver o">OFFICIAL</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#f2e3c8"/>
+<rect x="55" y="24" width="90" height="40" fill="#c8a06a"/><path d="M45 28 L100 6 L155 28 Z" fill="#8a5a2e"/>
+<text x="100" y="52" font-size="20" font-weight="900" fill="#0f1922" text-anchor="middle">&pound;2,166</text>
+</svg></div>
+<h3>9 &middot; UK energy price cap to rise 26% in January</h3>
+<p>Ofgem: typical bill &pound;1,723 &rarr; &pound;2,166 a year from 1 Jan.</p>
+<div class="foot"><span class="pill" style="background:#1d4e89">LONDON &middot; ENERGY</span><span class="ver o">OFFICIAL</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#bfe0ee"/><rect y="46" width="200" height="18" fill="#1e7d46"/>
+<rect x="60" y="10" width="4" height="36" fill="#0f1922"/><rect x="136" y="10" width="4" height="36" fill="#0f1922"/>
+<rect x="22" y="10" width="42" height="22" fill="#1d4e89"/><text x="43" y="25" font-size="11" font-weight="900" fill="#fff" text-anchor="middle">AUS</text>
+<rect x="138" y="10" width="42" height="22" fill="#2a9d8f"/><text x="159" y="25" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">SOL</text>
+<text x="100" y="60" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">A$740m &middot; 10 YEARS</text>
+</svg></div>
+<h3>10 &middot; Solomon Islands signs A$740m security pact</h3>
+<p>Canberra becomes &lsquo;primary security partner&rsquo;.</p>
+<div class="foot"><span class="pill" style="background:#8a2f5c">CANBERRA &middot; DIPLOMACY</span><span class="ver o">OFFICIAL</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#d9e8f2"/>
+<path d="M0 24 L60 14 L60 64 L0 64 Z" fill="#8a94a6"/><path d="M200 18 L140 10 L140 64 L200 64 Z" fill="#8a94a6"/>
+<rect y="36" width="200" height="28" fill="#1d4e89"/>
+<rect x="78" y="42" width="44" height="9" fill="#0f1922"/><rect x="86" y="35" width="28" height="7" fill="#3a3a3a"/>
+<circle cx="150" cy="48" r="4" fill="#a31621"/><circle cx="168" cy="42" r="4" fill="#a31621"/>
+<text x="100" y="12" font-size="10" font-weight="900" fill="#a31621" text-anchor="middle">2 TANKERS HIT MINES</text>
+</svg></div>
+<h3>11 &middot; Iran says two tankers hit mines in the strait</h3>
+<p>IRGC: the vessels took an &lsquo;unauthorised route&rsquo;; both burned.</p>
+<div class="foot"><span class="pill" style="background:#8a6d1b">HORMUZ &middot; WAR</span><span class="ver c">CLAIM</span></div>
+</div>
+<div class="card"><div class="art"><svg viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="64" fill="#cfe3ef"/><rect y="42" width="200" height="22" fill="#1d4e89"/>
+<path d="M40 42 L60 26 L140 26 L160 42 Z" fill="#3a3a3a"/>
+<rect x="95" y="16" width="10" height="10" fill="#0f1922"/>
+<g fill="#0f1922"><circle cx="70" cy="12" r="2.5"/><circle cx="90" cy="8" r="2.5"/><circle cx="110" cy="11" r="2.5"/><circle cx="130" cy="7" r="2.5"/><circle cx="150" cy="12" r="2.5"/><circle cx="80" cy="20" r="2.5"/><circle cx="120" cy="19" r="2.5"/></g>
+<text x="100" y="60" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">7 SEA DRONES &middot; 2 DEAD</text>
+</svg></div>
+<h3>12 &middot; 7 sea drones sink Russian corvette off Libya</h3>
+<p>Seven drones hit the Merkury at dock; 2 Libyan officers die.</p>
+<div class="foot"><span class="pill" style="background:#a31621">BENGHAZI &middot; WAR</span><span class="ver r">REPORTED</span></div>
+</div>
+</div>
+<div class="lower">
+<div class="mapcard"><h2>WHERE IT HAPPENED <span>&mdash; stories 1&ndash;12 pinned</span></h2><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="170" fill="#d9e8f2"/>
+<path d="M18 28 L62 14 L96 24 L92 48 L68 62 L44 56 L24 44 Z" fill="#c9d6c2"/>
+<path d="M72 76 L96 70 L108 92 L96 116 L80 100 Z" fill="#c9d6c2"/>
+<path d="M138 20 L166 12 L182 26 L170 42 L148 38 Z" fill="#c9d6c2"/>
+<path d="M144 56 L176 50 L192 72 L182 102 L160 106 L146 80 Z" fill="#c9d6c2"/>
+<path d="M186 14 L262 10 L286 30 L272 62 L232 66 L202 46 Z" fill="#c9d6c2"/>
+<path d="M248 112 L282 106 L290 126 L264 134 L246 122 Z" fill="#c9d6c2"/>
+<g font-size="8" font-weight="900" fill="#fff" text-anchor="middle">
+<circle cx="86" cy="48" r="7" fill="#a31621"/><text x="86" y="51">1</text>
+<circle cx="256" cy="50" r="7" fill="#a31621"/><text x="256" y="53">2</text>
+<circle cx="232" cy="47" r="7" fill="#a31621"/><text x="232" y="50">3</text>
+<circle cx="176" cy="57" r="7" fill="#a31621"/><text x="176" y="60">4</text>
+<circle cx="186" cy="66" r="7" fill="#a31621"/><text x="186" y="69">5</text>
+<circle cx="175" cy="37" r="7" fill="#a31621"/><text x="175" y="40">6</text>
+<circle cx="196" cy="76" r="7" fill="#a31621"/><text x="196" y="79">7</text>
+<circle cx="225" cy="63" r="7" fill="#a31621"/><text x="225" y="66">8</text>
+<circle cx="150" cy="36" r="7" fill="#a31621"/><text x="150" y="39">9</text>
+<circle cx="283" cy="94" r="7" fill="#a31621"/><text x="283" y="97">10</text>
+<circle cx="206" cy="60" r="7" fill="#a31621"/><text x="206" y="63">11</text>
+<circle cx="164" cy="68" r="7" fill="#a31621"/><text x="164" y="71">12</text>
+</g>
+<text x="8" y="162" font-size="8" fill="#22303e">Pins match story numbers 1&ndash;12.</text>
+</svg>
+<div class="keys">Pins: stories 1&ndash;12. Bar &ldquo;1&rdquo; = Sub-Saharan Africa, S. Asia, Global.</div>
+</div>
+<div class="list"><h2>ALSO ON WEDNESDAY 25 NOVEMBER <span>&mdash; 21 more stories</span></h2><div class="cols">
+<ul>
+<li><b>13</b> BOGOR &mdash; 9 dead, 17 trapped in gold mine <span class="t r">R</span></li>
+<li><b>14</b> ED DAMAZIN &mdash; RSF drones kill at least 19 <span class="t r">R</span></li>
+<li><b>15</b> BRUSSELS &mdash; EU Quantum Act: &euro;50bn fund <span class="t">O</span></li>
+<li><b>16</b> KYIV &mdash; Ukraine needs &euro;115bn for 2027 <span class="t r">R</span></li>
+<li><b>17</b> WASHINGTON &mdash; 3rd carrier group sent to Gulf <span class="t r">R</span></li>
+<li><b>18</b> CARTAGENA &mdash; 30 hostages freed in siege <span class="t r">R</span></li>
+<li><b>19</b> PARIS &mdash; Eurostar strike cancels 8 trains <span class="t">O</span></li>
+<li><b>20</b> ATHENS &mdash; 24-hour strike halts ferries <span class="t r">R</span></li>
+<li><b>21</b> LONDON &mdash; Poundland collapses; 11,000 jobs <span class="t r">R</span></li>
+<li><b>22</b> ADEN &mdash; UN: 364,000 displaced since Oct <span class="t">O</span></li>
+<li><b>23</b> SYDNEY &mdash; Australia&rsquo;s inflation jumps to 4.9% <span class="t">O</span></li>
+</ul>
+<ul>
+<li><b>24</b> NEW YORK &mdash; Dow +0.3%, Nasdaq &minus;0.6% <span class="t">O</span></li>
+<li><b>25</b> JERUSALEM &mdash; Judges urge dropping Case 4000 <span class="t r">R</span></li>
+<li><b>26</b> MOSCOW &mdash; Leak: 490,334 Russians dead <span class="t r">R</span></li>
+<li><b>27</b> TOKYO &mdash; Electron &minus;12.5%; Advantest &minus;12.9% <span class="t">O</span></li>
+<li><b>28</b> KUALA LUMPUR &mdash; Malaysia sues Google, RM600m <span class="t r">R</span></li>
+<li><b>29</b> MEXICO &mdash; 2 fugitives sought, incl. G&oacute;mez Mont <span class="t r">R</span></li>
+<li><b>30</b> PARANA &mdash; Storms kill 6, hit 10 towns <span class="t r">R</span></li>
+<li><b>31</b> WASHINGTON &mdash; US GDP revised up to 4.3% <span class="t">O</span></li>
+<li><b>32</b> SPACE &mdash; Hera finds DART crater, 2nd asteroid <span class="t">O</span></li>
+<li><b>33</b> IOWA &mdash; Army detonates 5 tons of lead azide <span class="t">O</span></li>
+</ul>
+</div></div>
+</div>
+<div class="datecheck"><b>DATE CHECK</b> &mdash; Every story above happened or was first reported on Wednesday 25 November 2026. LEFT OUT, NOT 25 NOVEMBER: Houthi strike on Riyadh&rsquo;s tallest tower (Tue 24) &middot; CAS reinstates Senegal as AFCON champions (Tue 24) &middot; CIA&ndash;ODNI system breach first reported (Tue 24) &middot; Dow&rsquo;s first close above 50,000 (Tue 24). NOT YET: US Thanksgiving (Thu 26) &middot; US tariff hearings (Jan 2027) &middot; Bangladesh wage starts (1 Jan 2027).</div>
+<div class="sources">Sources: Reuters, AP, AFP, Al Jazeera, BBC, DW, France 24, CNBC, USTR, Ofgem, ESA, UN. Every drawing original. O = OFFICIAL (an authority&rsquo;s own word) &middot; R = REPORTED (press report) &middot; C = CLAIM (one side&rsquo;s say-so).</div>
+</div></body></html>
